@@ -1,0 +1,188 @@
+/* General */
+body {
+  background: linear-gradient(to bottom, rgb(230, 200, 255), rgb(202, 146, 255));
+  margin: 0;
+  font-family: "Segoe UI", Verdana, sans-serif;
+  line-height: 1.6;
+  color: #2c2c2c;
+  text-align: center;
+}
+
+h3 {
+   text-align: left;
+   padding-left: 70px;
+}
+
+/* Navigation */
+nav {
+  background-color: rgb(145, 97, 255);
+  padding: 2px;
+  text-align: center;
+  position: fixed;
+  width: 100%;
+  
+}
+
+.otherpages {
+  background-color: rgb(195, 152, 255);
+  color: white;
+  border-radius: 20px;
+  padding: 10px 18px;
+  margin: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.otherpages:hover {
+  background-color: rgb(137, 99, 230);
+  transform: scale(1.05);
+}
+
+#sbar {
+  display: inline-block;
+  margin-left: 15px;
+  margin-top: 30px;
+  padding-left: 550px;
+  color: white;
+  font-style: italic;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+#logo {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin-top: 150px;
+}
+
+header h1 {
+  font-style: italic;
+  color: rgb(203, 147, 255);
+  margin: 10px 0 5px 0;
+  font-size: 2.5rem;
+}
+
+/* Headings */
+h2 {
+  color: rgb(137, 248, 163);
+  text-align: center;
+  margin-top: 40px;
+}
+
+h3 {
+  color: rgb(145, 97, 255);
+  margin-top: 20px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1rem;
+  max-width: 850px;
+  margin: 15px auto;
+  text-align: justify;
+}
+
+/* Table */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+table caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: rgb(145, 97, 255);
+}
+
+table th {
+  background-color: rgb(195, 152, 255);
+  color: white;
+  padding: 10px;
+}
+
+table td {
+  padding: 8px 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+/* Notes */
+.note {
+  text-align: center;
+  font-style: italic;
+  color: #444;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+
+}
+
+figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  color: #555;
+}
+
+/* CTA */
+#cta {
+  background: rgb(195, 152, 255, 0.2);
+  padding: 25px;
+  text-align: center;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: 80%;
+}
+
+#cta a {
+  color: rgb(145, 97, 255);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#cta a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: rgb(145, 97, 255);
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: rgb(137, 248, 163);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
